@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Login_register.Pages.LoginPage"
+             Title="LoginPage">
+    <VerticalStackLayout>
+        <Label 
+            Text="Welcome"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Entry 
+            x:Name="usernameEntry"
+            Placeholder="Usuario"
+            Margin="20,10"/>
+        <Entry
+            x:Name="PasswordEntry"
+            Placeholder="Password"
+            Margin="20,10"
+            IsPassword="True"
+            />
+        <Button
+            Text="Login"
+            Margin="20,10"
+            Clicked="OnLoginButtonClicked"/>
+        <Button
+            Text="Register"
+            Margin="20,10"
+            Clicked="OnRegisterButtonClicked"/>
+    </VerticalStackLayout>
+</ContentPage>
